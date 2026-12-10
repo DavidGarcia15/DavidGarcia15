@@ -38,6 +38,14 @@ Não quero deixar este perfil com cara de currículo engessado. A ideia é reuni
 - 🦔 **ONriço** — um experimento com uma criatura virtual que aprende e explora.
 - 🐐 **Cabra da Peste Studios** — meu pequeno estúdio independente e espaço de criação.
 
+## 🔎 Conheça cada projeto
+
+| Projeto | Página de apresentação | Código-fonte |
+|---|---|---|
+| 🌵 **Terra de Brasa** | [Portfólio pessoal](https://davidgarcia15.github.io/marcosdavidalvesgarcia.github.io./projetos/terra-de-brasa/) · [Site do estúdio](https://davidgarcia15.github.io/Cabra-da-Peste-Studios/jogos/terra-de-brasa/) | [Repositório](https://github.com/DavidGarcia15/Terra-de-Brasa) |
+| 🦔 **ONriço** | [Portfólio pessoal](https://davidgarcia15.github.io/marcosdavidalvesgarcia.github.io./projetos/onrico/) · [Site do estúdio](https://davidgarcia15.github.io/Cabra-da-Peste-Studios/jogos/?id=onrico) | [Repositório](https://github.com/DavidGarcia15/ONrico-VIDA) |
+| 🐐 **Cabra da Peste Studios** | [Site oficial](https://davidgarcia15.github.io/Cabra-da-Peste-Studios/) | [Repositório do site](https://github.com/DavidGarcia15/Cabra-da-Peste-Studios) |
+
 ## 🧩 Meu cantinho no GitHub
 
 <div align="center">
