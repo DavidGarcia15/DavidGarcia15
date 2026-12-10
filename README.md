@@ -71,7 +71,9 @@ Não quero deixar este perfil com cara de currículo engessado. A ideia é reuni
 
 **Feito no ritmo de quem está sempre descobrindo alguma coisa nova.** ✨
 
+<a href="https://www.linkedin.com/in/marcos-david-alves-garcia-293692455/">LinkedIn</a> ·
 <a href="https://github.com/DavidGarcia15">GitHub</a> ·
-<a href="https://github.com/DavidGarcia15?tab=repositories">Meus repositórios</a>
+<a href="https://github.com/DavidGarcia15?tab=repositories">Meus repositórios</a> ·
+<a href="https://davidgarcia15.github.io/marcosdavidalvesgarcia.github.io./">Portfólio</a>
 
 </div>
